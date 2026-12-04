@@ -1,12 +1,11 @@
 // Lab 9: Print all even numbers from 1 to 100.
 #include <stdio.h>
 
-int main(void) {
-    int number;
-
-    for (number = 2; number <= 100; number += 2) {
-        printf("%d%s", number, number == 100 ? "\n" : " ");
+int main() {
+    int i;
+    for (i = 1; i <= 100; i++) {
+        if (i % 2 == 0)
+            printf("%d ", i);
     }
-
     return 0;
 }

@@ -1,18 +1,15 @@
 // Lab 5: Swap two integers without using a temporary variable.
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int first, second;
 
     printf("Enter two integers: ");
-    if (scanf("%d %d", &first, &second) != 2) {
-        printf("Invalid input.\n");
-        return 1;
-    }
+    scanf("%d %d", &first, &second);
 
-    first ^= second;
-    second ^= first;
-    first ^= second;
+    first = first + second;
+    second = first - second;
+    first = first - second;
 
     printf("After swapping: first = %d, second = %d\n", first, second);
     return 0;

@@ -1,15 +1,11 @@
 // Lab 6: Check whether an integer is odd or even.
 #include <stdio.h>
 
-int main(void) {
+int main() {
     int number;
 
     printf("Enter an integer: ");
-    if (scanf("%d", &number) != 1) {
-        printf("Invalid input.\n");
-        return 1;
-    }
-
+    scanf("%d", &number);
     if (number % 2 == 0) {
         printf("%d is even.\n", number);
     } else {

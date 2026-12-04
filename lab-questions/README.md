@@ -24,12 +24,12 @@ gcc sum.c -o sum
 | 11 | Find the factorial of a given number. | [factorial.c](./factorial.c) |
 | 12 | Generate the Fibonacci series up to N terms. | [fibonacci.c](./fibonacci.c) |
 | 13 | Check whether a given number is a palindrome. | [palindrome.c](./palindrome.c) |
-| 14 | Check whether a given number is an Armstrong number. | [armstrong.c](./armstrong.c) |
+| 14 | Check whether a three-digit number is an Armstrong number. | [armstrong.c](./armstrong.c) |
 | 15 | Check whether a given number is prime or composite. | [prime-composite.c](./prime-composite.c) |
 
 ## Notes
 
-- For Lab 1, enter your own details when prompted.
-- Factorial accepts values from 0 to 20 so the result fits in the chosen integer type.
-- Fibonacci accepts up to 94 terms so all displayed terms fit in the chosen integer type.
+- For Lab 1, replace the sample details in `name.c` with your own.
+- Use small input values for factorial and Fibonacci so the results fit in an `int`.
+- Lab 14 checks three-digit Armstrong numbers.
 - Zero and one (as well as negative integers) are neither prime nor composite.

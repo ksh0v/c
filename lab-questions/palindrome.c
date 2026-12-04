@@ -1,35 +1,22 @@
-// Lab 13: Check whether a non-negative integer is a palindrome.
-#include <limits.h>
+// Lab 13: Check whether a number is a palindrome.
 #include <stdio.h>
 
-int main(void) {
-    long long number, original, remaining, reversed = 0;
-    int is_palindrome = 1;
+int main() {
+    int number, original, reversed = 0, digit;
 
-    printf("Enter a non-negative integer: ");
-    if (scanf("%lld", &number) != 1 || number < 0) {
-        printf("Invalid input. Enter a non-negative integer.\n");
-        return 1;
-    }
-
+    printf("Enter a number: ");
+    scanf("%d", &number);
     original = number;
-    remaining = number;
-    while (remaining > 0) {
-        int digit = (int)(remaining % 10);
-
-        if (reversed > (LLONG_MAX - digit) / 10) {
-            is_palindrome = 0;
-            break;
-        }
+    while (number > 0) {
+        digit = number % 10;
         reversed = reversed * 10 + digit;
-        remaining /= 10;
+        number /= 10;
     }
 
-    if (is_palindrome && original == reversed) {
-        printf("%lld is a palindrome.\n", original);
+    if (original == reversed) {
+        printf("Palindrome\n");
     } else {
-        printf("%lld is not a palindrome.\n", original);
+        printf("Not a palindrome\n");
     }
-
     return 0;
 }
