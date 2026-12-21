@@ -20,6 +20,7 @@ syllabus.
 | --- | --- |
 | [`lab-questions/`](./lab-questions/) | BCA practical and lab questions |
 | [`exam-questions/`](./exam-questions/) | Class and monthly test question papers |
+| [`matrix/`](./matrix/) | Matrix chapter notes and C solutions |
 
 As the repository grows, more folders may be added to organize material by
 semester or subject.
