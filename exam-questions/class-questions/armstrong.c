@@ -1,14 +1,5 @@
 #include <stdio.h>
 
-long long power(int base, int exponent)
-{
-    long long result = 1;
-    for (int i = 0; i < exponent; i++) {
-        result *= base;
-    }
-    return result;
-}
-
 int main(void)
 {
     int number, digits = 0;
@@ -29,7 +20,11 @@ int main(void)
     temp = number;
     do {
         int digit = temp % 10;
-        sum += power(digit, digits);
+        long long digitPower = 1;
+        for (int i = 0; i < digits; i++) {
+            digitPower *= digit;
+        }
+        sum += digitPower;
         temp /= 10;
     } while (temp != 0);
 

@@ -3,6 +3,7 @@
 int main(void)
 {
     double first, second;
+    double result;
     char operator;
 
     printf("Enter an expression (number operator number): ");
@@ -13,24 +14,26 @@ int main(void)
 
     switch (operator) {
         case '+':
-            printf("%.2f\n", first + second);
+            result = first + second;
             break;
         case '-':
-            printf("%.2f\n", first - second);
+            result = first - second;
             break;
         case '*':
-            printf("%.2f\n", first * second);
+            result = first * second;
             break;
         case '/':
             if (second == 0) {
                 printf("Cannot divide by zero.\n");
                 return 1;
             }
-            printf("%.2f\n", first / second);
+            result = first / second;
             break;
         default:
             printf("Invalid operator.\n");
             return 1;
     }
+
+    printf("%.2f\n", result);
     return 0;
 }
